@@ -1,7 +1,7 @@
 # ERASMUS MATCHER AI 
 > **Study Without Borders**:  An intelligent semantic search engine and AI chatbot that helps university students find the best matching courses for their Erasmus+ exchange programs.
 
-Made by **Stack Underflow** for the **2026 hackathon by Netcompany**
+Developed by **Stack Underflow** for the **2026 hackathon by Netcompany**
 
 ## THE PROBLEM
 > Currently, finding matching courses between a home university and a host university abroad is a highly manual, bureaucratic, and tedious process. Students spend weeks reading hundreds of pages of PDF syllabuses in foreign languages, trying to guess which courses correspond to their curriculum.
@@ -97,3 +97,12 @@ docker-compose up --build
 **4. READY TO GO !!!**
 
 Open your browser and navigate to: http://localhost:8080
+
+
+## My Contribution
+- Contributed to the development of the main application logic in `app.py`
+- Worked on frontend components to improve user interaction and usability
+- Collaborated with the team during the Netcompany Hackathon 2026 to build a functional AI-powered web application
+
+## Notes
+This project was developed as part of a team hackathon (Stack Underflow).
