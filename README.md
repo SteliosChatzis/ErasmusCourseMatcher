@@ -105,4 +105,4 @@ Open your browser and navigate to: http://localhost:8080
 - Collaborated with the team during the Netcompany Hackathon 2026 to build a functional AI-powered web application
 
 ## Notes
-This project was developed as part of a team hackathon (Stack Underflow).
+This project was developed as part of a team project for **Netcompany Hackathon 2026**.
